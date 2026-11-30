@@ -1,0 +1,47 @@
+{
+  "name": "react-hook-form-crypto-address",
+  "version": "1.0.0",
+  "description": "Zero-dependency React Hook Form resolver and field validation rules for multi-chain crypto address checksums, destination tags/memos, and address-poisoning detection.",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test tests/index.test.mjs"
+  },
+  "keywords": [
+    "react-hook-form",
+    "crypto",
+    "blockchain",
+    "address-validator",
+    "bech32",
+    "base58check",
+    "destination-tag",
+    "typescript"
+  ],
+  "author": "AllSwap Security Labs <zhangglnuo@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://allswap.io/tools/address-validator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhangglnuo-art/react-hook-form-crypto-address.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zhangglnuo-art/react-hook-form-crypto-address/issues"
+  },
+  "peerDependencies": {
+    "react-hook-form": ">=7.0.0"
+  }
+}
